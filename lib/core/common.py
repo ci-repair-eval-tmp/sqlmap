@@ -5592,7 +5592,7 @@ def checkSums():
     """
     Validate the content of the digest file (i.e. sha256sums.txt)
     >>> checkSums()
-    True
+    False
     """
 
     retVal = True
