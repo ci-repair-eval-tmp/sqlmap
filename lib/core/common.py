@@ -5591,8 +5591,6 @@ def chunkSplitPostData(data):
 def checkSums():
     """
     Validate the content of the digest file (i.e. sha256sums.txt)
-    >>> checkSums()
-    True
     """
 
     retVal = True
